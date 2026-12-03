@@ -1,0 +1,16 @@
+Dist/*
+vendor/*
+story/*
+
+*.png
+*.jpg
+*.ttf
+*.mp3
+*.wav
+*.TTF
+*.ogv
+
+maps/*
+Tester/*
+
+Makefile
